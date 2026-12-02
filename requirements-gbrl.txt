@@ -1,0 +1,8 @@
+# Python 3.12+ recommended.
+# On the GPU training machine, install a CUDA build of torch first, e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+pyboy>=2.9
+gymnasium>=1.0
+stable-baselines3>=2.4
+tensorboard
+pillow

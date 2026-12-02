@@ -8,3 +8,12 @@ PokemonRed.gb.ram
 run_stats.csv
 run_stats.csv
 run_stats.csv
+
+# gbrl
+.venv/
+runs/
+rom/*.gb
+rom/*.gbc
+rom/*.ram
+__pycache__/
+states/kirby_*
